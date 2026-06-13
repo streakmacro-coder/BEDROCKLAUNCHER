@@ -1,0 +1,6 @@
+{
+  "name": "MCPE Mod Launcher",
+  "description": "A dark-themed custom Minecraft Bedrock Edition (MCPE) Mod Launcher and DLL injection simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
